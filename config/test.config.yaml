@@ -1,0 +1,8 @@
+push_number: 100
+kafka:
+  brokers:
+    - 127.0.0.1:9092
+  compression_type: zstd
+  max_retry_time: 3
+  max_bytes_size: 20971520
+  topic: test_v1
